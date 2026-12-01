@@ -44,17 +44,17 @@ result = api.build("saves", "site", load(), progress=lambda p: print(p.step, p.s
 
 ## Desktop (Windows)
 
-Download `ck3-chronicle-v<version>-windows.exe` from a
-[release](https://github.com/diegoami/ck3-chronicle/releases) and run it. There
-is no installer. The window finds your save folder
+Install from source as described under [Use](#use), then run:
+
+```sh
+ck3chronicle gui
+```
+
+The window finds your save folder
 (`Documents\Paradox Interactive\Crusader Kings III\save games`) and lists the
 playthroughs in it. Tick the ones you want and press **Build**, then **Open
 chronicle**.
 
-- **Windows will warn you the first time.** The program is not code-signed, so
-  SmartScreen says it is from an unknown publisher: choose *More info → Run
-  anyway*. Some antivirus programs are wary of single-file Python programs
-  too.
 - **It takes a while the first time**: about a minute per save, and up to
   about 1 GB of memory. After that, a cache in `%LOCALAPPDATA%\ck3-chronicle`
   makes rebuilds fast. *File → Clear cache* empties it.
